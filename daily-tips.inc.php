@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daily Wellness Tips - Men's Force</title>
+    <title>Codzienne wskazówki zdrowotne - Men's Force</title>
     <meta name="description" content="Daily lifestyle tips and practices for optimal male sexual health">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -19,14 +19,14 @@
                 </a>
                 
                 <nav class="nav desktop-nav">
-                    <a href="index.php" class="nav-link">Home</a>
-                    <a href="aphrodisiac-african-juice.php" class="nav-link">Aphrodisiac African Juice</a>
-                    <a href="additional-recipes.php" class="nav-link">Additional Recipes</a>
-                    <a href="daily-tips.php" class="nav-link">Daily Tips</a>
-                    <a href="exercises.php" class="nav-link">Exercises</a>
-                    <a href="foods-to-avoid.php" class="nav-link">Foods to Avoid</a>
-                    <a href="advanced-techniques.php" class="nav-link">Advanced Techniques</a>
-                    <a href="mental-preparation.php" class="nav-link">Mental Preparation</a>
+                    <a href="index.php" class="nav-link">Strona główna</a>
+                    <a href="aphrodisiac-african-juice.php" class="nav-link">Afrykański sok afrodyzjakowy</a>
+                    <a href="additional-recipes.php" class="nav-link">Dodatkowe przepisy</a>
+                    <a href="daily-tips.php" class="nav-link">Codzienne wskazówki</a>
+                    <a href="exercises.php" class="nav-link">Ćwiczenia</a>
+                    <a href="foods-to-avoid.php" class="nav-link">Żywność do unikania</a>
+                    <a href="advanced-techniques.php" class="nav-link">Zaawansowane techniki</a>
+                    <a href="mental-preparation.php" class="nav-link">Przygotowanie mentalne</a>
                 </nav>
                 
                 <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
@@ -37,14 +37,14 @@
             </div>
             
             <nav class="mobile-nav" id="mobileNav">
-                <a href="index.php" class="nav-link">Home</a>
-                <a href="aphrodisiac-african-juice.php" class="nav-link">Aphrodisiac African Juice</a>
-                <a href="additional-recipes.php" class="nav-link">Additional Recipes</a>
-                <a href="daily-tips.php" class="nav-link">Daily Tips</a>
-                <a href="exercises.php" class="nav-link">Exercises</a>
-                <a href="foods-to-avoid.php" class="nav-link">Foods to Avoid</a>
-                <a href="advanced-techniques.php" class="nav-link">Advanced Techniques</a>
-                <a href="mental-preparation.php" class="nav-link">Mental Preparation</a>
+                <a href="index.php" class="nav-link">Strona główna</a>
+                <a href="aphrodisiac-african-juice.php" class="nav-link">Afrykański sok afrodyzjakowy</a>
+                <a href="additional-recipes.php" class="nav-link">Dodatkowe przepisy</a>
+                <a href="daily-tips.php" class="nav-link">Codzienne wskazówki</a>
+                <a href="exercises.php" class="nav-link">Ćwiczenia</a>
+                <a href="foods-to-avoid.php" class="nav-link">Żywność do unikania</a>
+                <a href="advanced-techniques.php" class="nav-link">Zaawansowane techniki</a>
+                <a href="mental-preparation.php" class="nav-link">Przygotowanie mentalne</a>
             </nav>
         </div>
     </header>
@@ -86,7 +86,7 @@
                                 <li>High-protein breakfast within 1 hour</li>
                             </ul>
 
-                            <h4 style="color: #f59e0b; margin: 1.5rem 0 1rem 0;">Benefits</h4>
+                            <h4 style="color: #f59e0b; margin: 1.5rem 0 1rem 0;">Korzyści</h4>
                             <ul style="list-style: none; margin: 0; padding: 0;">
                                 <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
                                     <span style="color: #dc2626;">❤️</span>
@@ -128,7 +128,7 @@
                         <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
                             <div style="font-size: 2rem;">🥗</div>
                             <h3 style="margin: 0; font-size: 1.5rem;">Optimal Nutrition Guidelines</h3>
-                            <span style="background: rgba(255,255,255,0.2); padding: 0.25rem 0.75rem; border-radius: 15px; font-size: 0.8rem;">Daily</span>
+                            <span style="background: rgba(255,255,255,0.2); padding: 0.25rem 0.75rem; border-radius: 15px; font-size: 0.8rem;">Codziennie</span>
                         </div>
                         <p style="color: #bbf7d0; font-size: 1.1rem; margin: 0;">Fuel your body with the right nutrients for maximum sexual health and vitality</p>
                     </div>
@@ -397,7 +397,7 @@
                         <span class="logo-prime">FORCE</span>
                     </div>
                     <div class="copyright">
-                        <p>© <?php echo date('Y'); ?> Men's Force. All rights reserved.</p>
+                        <p>© <?php echo date('Y'); ?> Men's Force. Wszelkie prawa zastrzeżone.</p>
                     </div>
                 </div>
             </div>

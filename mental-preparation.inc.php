@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mental Preparation - Men's Force</title>
+    <title>Przygotowanie mentalne - Men's Force</title>
     <meta name="description" content="3-minute confidence boost and psychological readiness methods">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -19,14 +19,14 @@
                 </a>
                 
                 <nav class="nav desktop-nav">
-                    <a href="index.php" class="nav-link">Home</a>
-                    <a href="aphrodisiac-african-juice.php" class="nav-link">Aphrodisiac African Juice</a>
-                    <a href="additional-recipes.php" class="nav-link">Additional Recipes</a>
-                    <a href="daily-tips.php" class="nav-link">Daily Tips</a>
-                    <a href="exercises.php" class="nav-link">Exercises</a>
-                    <a href="foods-to-avoid.php" class="nav-link">Foods to Avoid</a>
-                    <a href="advanced-techniques.php" class="nav-link">Advanced Techniques</a>
-                    <a href="mental-preparation.php" class="nav-link">Mental Preparation</a>
+                    <a href="index.php" class="nav-link">Strona główna</a>
+                    <a href="aphrodisiac-african-juice.php" class="nav-link">Afrykański sok afrodyzjakowy</a>
+                    <a href="additional-recipes.php" class="nav-link">Dodatkowe przepisy</a>
+                    <a href="daily-tips.php" class="nav-link">Codzienne wskazówki</a>
+                    <a href="exercises.php" class="nav-link">Ćwiczenia</a>
+                    <a href="foods-to-avoid.php" class="nav-link">Żywność do unikania</a>
+                    <a href="advanced-techniques.php" class="nav-link">Zaawansowane techniki</a>
+                    <a href="mental-preparation.php" class="nav-link">Przygotowanie mentalne</a>
                 </nav>
                 
                 <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
@@ -37,14 +37,14 @@
             </div>
             
             <nav class="mobile-nav" id="mobileNav">
-                <a href="index.php" class="nav-link">Home</a>
-                <a href="aphrodisiac-african-juice.php" class="nav-link">Aphrodisiac African Juice</a>
-                <a href="additional-recipes.php" class="nav-link">Additional Recipes</a>
-                <a href="daily-tips.php" class="nav-link">Daily Tips</a>
-                <a href="exercises.php" class="nav-link">Exercises</a>
-                <a href="foods-to-avoid.php" class="nav-link">Foods to Avoid</a>
-                <a href="advanced-techniques.php" class="nav-link">Advanced Techniques</a>
-                <a href="mental-preparation.php" class="nav-link">Mental Preparation</a>
+                <a href="index.php" class="nav-link">Strona główna</a>
+                <a href="aphrodisiac-african-juice.php" class="nav-link">Afrykański sok afrodyzjakowy</a>
+                <a href="additional-recipes.php" class="nav-link">Dodatkowe przepisy</a>
+                <a href="daily-tips.php" class="nav-link">Codzienne wskazówki</a>
+                <a href="exercises.php" class="nav-link">Ćwiczenia</a>
+                <a href="foods-to-avoid.php" class="nav-link">Żywność do unikania</a>
+                <a href="advanced-techniques.php" class="nav-link">Zaawansowane techniki</a>
+                <a href="mental-preparation.php" class="nav-link">Przygotowanie mentalne</a>
             </nav>
         </div>
     </header>
@@ -519,7 +519,7 @@
                         <span class="logo-prime">FORCE</span>
                     </div>
                     <div class="copyright">
-                        <p>© <?php echo date('Y'); ?> Men's Force. All rights reserved.</p>
+                        <p>© <?php echo date('Y'); ?> Men's Force. Wszelkie prawa zastrzeżone.</p>
                     </div>
                 </div>
             </div>

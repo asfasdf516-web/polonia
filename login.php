@@ -76,16 +76,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         header('Location: ' . $redirect);
         exit;
     } else {
-        $error = 'Invalid username or password.';
+        $error = 'Nieprawidłowa nazwa użytkownika lub hasło.';
     }
 }
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Men's Force — Login</title>
+    <title>Men's Force — Logowanie</title>
     <link rel="stylesheet" href="style.css" />
     <style>
       .auth-wrap { min-height: 100vh; display:flex; align-items:center; justify-content:center; background: #0b0b0b; padding: 2rem; }
@@ -110,18 +110,18 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
           <span class="mf-line1">MEN'S</span>
           <span class="mf-line2">FORCE</span>
         </div>
-        <h1>Sign in to access your bonuses</h1>
-        <p>Use your provided username and password.</p>
+        <h1>Zaloguj się, aby uzyskać dostęp do bonusów</h1>
+        <p>Użyj podanej nazwy użytkownika i hasła.</p>
         <?php if (!empty($error)): ?>
           <div class="error"><?= htmlspecialchars($error) ?></div>
         <?php endif; ?>
-        <label for="username">Username</label>
+        <label for="username">Nazwa użytkownika</label>
         <input id="username" name="username" type="text" required />
-        <label for="password">Password</label>
+        <label for="password">Hasło</label>
         <input id="password" name="password" type="password" required />
         <div class="actions">
           <div></div>
-          <button class="btn-login" type="submit">Log In</button>
+          <button class="btn-login" type="submit">Zaloguj się</button>
         </div>
       </form>
     </div>

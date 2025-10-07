@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Five Positions to Make Her Squirt - Men's Force</title>
+    <title>Pięć pozycji, które sprawią, że ona tryska - Men's Force</title>
     <meta name="description" content="Ancient Kama Sutra positions for extreme female pleasure">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -19,8 +19,8 @@
                 </a>
                 
                 <nav class="nav desktop-nav">
-                    <a href="index.php" class="nav-link">Home</a>
-                    <a href="logout.php" class="nav-link">Logout</a>
+                    <a href="index.php" class="nav-link">Strona główna</a>
+                    <a href="logout.php" class="nav-link">Wyloguj</a>
                 </nav>
                 
                 <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
@@ -31,8 +31,8 @@
             </div>
             
             <nav class="mobile-nav" id="mobileNav">
-                <a href="index.php" class="nav-link">Home</a>
-                <a href="logout.php" class="nav-link">Logout</a>
+                <a href="index.php" class="nav-link">Strona główna</a>
+                <a href="logout.php" class="nav-link">Wyloguj</a>
             </nav>
         </div>
     </header>
@@ -505,7 +505,7 @@
                         <span class="logo-prime">FORCE</span>
                     </div>
                     <div class="copyright">
-                        <p>© <?php echo date('Y'); ?> Men's Force. All rights reserved.</p>
+                        <p>© <?php echo date('Y'); ?> Men's Force. Wszelkie prawa zastrzeżone.</p>
                     </div>
                 </div>
             </div>

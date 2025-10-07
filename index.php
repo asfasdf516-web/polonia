@@ -1,11 +1,11 @@
 <?php require __DIR__ . '/auth.php'; ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Men's Force — Bonuses Portal</title>
-    <meta name="description" content="Get access to all your Men's Force bonuses">
+    <title>Men's Force — Portal Bonusów</title>
+    <meta name="description" content="Uzyskaj dostęp do wszystkich bonusów Men's Force">
     <link rel="stylesheet" href="style.css">
     <script src="main.js" defer></script>
     <style>
@@ -28,8 +28,8 @@
                 </a>
 
                 <nav class="nav desktop-nav">
-                    <a href="index.php" class="nav-link">Home</a>
-                    <a href="logout.php" class="nav-link">Logout</a>
+                    <a href="index.php" class="nav-link">Strona główna</a>
+                    <a href="logout.php" class="nav-link">Wyloguj</a>
                 </nav>
 
                 <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
@@ -40,8 +40,8 @@
             </div>
 
             <nav class="mobile-nav" id="mobileNav">
-                <a href="index.php" class="nav-link">Home</a>
-                <a href="logout.php" class="nav-link">Logout</a>
+                <a href="index.php" class="nav-link">Strona główna</a>
+                <a href="logout.php" class="nav-link">Wyloguj</a>
             </nav>
         </div>
     </header>
@@ -55,7 +55,7 @@
                         <span class="hero-mens">MEN'S</span>
                         <span class="hero-force">FORCE</span>
                     </h1>
-                    <p class="hero-subtitle">Get access to all your bonuses.</p>
+                    <p class="hero-subtitle">Uzyskaj dostęp do wszystkich swoich bonusów.</p>
                 </div>
             </div>
         </section>
@@ -66,16 +66,16 @@
                 <div class="dosage-card" style="background: white; border-radius: 12px; padding: 2rem; max-width: 700px; margin: 0 auto; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
                     <div style="display: grid; gap: 1.5rem;">
                         <div>
-                            <h3 style="color: #dc2626; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Daily Dosage</h3>
-                            <p style="color: #374151; line-height: 1.6;">Take 1 capsule per day with water.</p>
+                            <h3 style="color: #dc2626; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Dawka dzienna</h3>
+                            <p style="color: #374151; line-height: 1.6;">Przyjmuj 1 kapsułkę dziennie z wodą.</p>
                         </div>
                         <div>
-                            <h3 style="color: #dc2626; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Best Time</h3>
-                            <p style="color: #374151; line-height: 1.6;">Take at the same time every day — choose a time that works for your schedule and stick to it for best results.</p>
+                            <h3 style="color: #dc2626; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Najlepszy czas</h3>
+                            <p style="color: #374151; line-height: 1.6;">Przyjmuj o tej samej porze każdego dnia — wybierz czas odpowiedni dla Twojego harmonogramu i trzymaj się go, aby uzyskać najlepsze rezultaty.</p>
                         </div>
                         <div>
-                            <h3 style="color: #dc2626; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Need Help?</h3>
-                            <p style="color: #374151; line-height: 1.6;">For questions or support, please contact:<br><a href="mailto:clientassistdesk@gmail.com" style="color: #dc2626; text-decoration: none; font-weight: 500;">clientassistdesk@gmail.com</a></p>
+                            <h3 style="color: #dc2626; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Potrzebujesz pomocy?</h3>
+                            <p style="color: #374151; line-height: 1.6;">W razie pytań lub wsparcia, skontaktuj się:<br><a href="mailto:clientassistdesk@gmail.com" style="color: #dc2626; text-decoration: none; font-weight: 500;">clientassistdesk@gmail.com</a></p>
                         </div>
                     </div>
                 </div>
@@ -88,20 +88,20 @@
                 <div class="modules-grid">
                     <a href="bonus-positions.php" class="module-card featured">
                         <div class="module-icon">❤️</div>
-                        <h3>The Five Positions to Make Her Squirt</h3>
-                        <p>Carefully selected positions inspired by ancient Kama Sutra to trigger deep sensitivity points and deliver new levels of pleasure.</p>
+                        <h3>Pięć pozycji, które sprawią, że ona tryska</h3>
+                        <p>Starannie dobrane pozycje zainspirowane starożytną Kamasutrą, aby pobudzić głębokie punkty wrażliwe i dostarczyć nowych poziomów przyjemności.</p>
                     </a>
 
                     <a href="bonus-private-session.php" class="module-card">
                         <div class="module-icon">🧠</div>
-                        <h3>Adult Actor Performance Masterclass</h3>
-                        <p>In‑depth written protocol to build control and endurance — practical drills, pacing, and breathwork to go 30–60+ minutes.</p>
+                        <h3>Masterclass wydolności aktora filmów dla dorosłych</h3>
+                        <p>Szczegółowy protokół pisemny do budowania kontroli i wytrzymałości — praktyczne ćwiczenia, tempo i praca z oddechem, aby trwać 30–60+ minut.</p>
                     </a>
 
                     <a href="bonus-lesbian-trick.php" class="module-card">
                         <div class="module-icon">💋</div>
-                        <h3>The Lesbian Trick</h3>
-                        <p>Practical, explicit guide on how to make a woman climax using only your tongue and fingers — understand every pleasure button.</p>
+                        <h3>Lesbijska sztuczka</h3>
+                        <p>Praktyczny, szczegółowy przewodnik, jak sprawić, by kobieta osiągnęła orgazm używając tylko języka i palców — poznaj każdy przycisk przyjemności.</p>
                     </a>
                 </div>
                 
@@ -112,49 +112,49 @@
         <section class="modules">
             <div class="container">
                 <div class="section-header">
-                    <h2>Extra Bonuses</h2>
-                    <p>Additional resources to accelerate your results.</p>
+                    <h2>Dodatkowe bonusy</h2>
+                    <p>Dodatkowe zasoby, które przyspieszą Twoje rezultaty.</p>
                 </div>
                 <div class="modules-grid">
                     <a href="bonus-audio.php" class="module-card">
                         <div class="module-icon">🎧</div>
-                        <h3>3‑Minute Confidence Audio</h3>
-                        <p>Quick mental reset to eliminate anxiety and activate performance confidence.</p>
+                        <h3>3-minutowe audio pewności siebie</h3>
+                        <p>Szybki reset mentalny, aby wyeliminować lęk i aktywować pewność wydajności.</p>
                     </a>
                     <a href="aphrodisiac-african-juice.php" class="module-card">
                         <div class="module-icon">🧪</div>
-                        <h3>Aphrodisiac African Juice</h3>
-                        <p>Core daily protocol to support hardness, stamina, and confidence.</p>
+                        <h3>Afrykański sok afrodyzjakowy</h3>
+                        <p>Główny codzienny protokół wspierający twardość, wytrzymałość i pewność siebie.</p>
                     </a>
                     <a href="additional-recipes.php" class="module-card">
                         <div class="module-icon">📚</div>
-                        <h3>Additional Recipes</h3>
-                        <p>Complementary combinations to layer on top of your main stack.</p>
+                        <h3>Dodatkowe przepisy</h3>
+                        <p>Uzupełniające kombinacje do naszłowania na główny zestaw.</p>
                     </a>
                     <a href="daily-tips.php" class="module-card">
                         <div class="module-icon">🎯</div>
-                        <h3>Daily Wellness Tips</h3>
-                        <p>Simple lifestyle tweaks that compound into lasting results.</p>
+                        <h3>Codzienne wskazówki zdrowotne</h3>
+                        <p>Proste zmiany w stylu życia, które przekształcają się w trwałe rezultaty.</p>
                     </a>
                     <a href="exercises.php" class="module-card">
                         <div class="module-icon">💪</div>
-                        <h3>Exercise Program</h3>
-                        <p>Targeted exercises for control, blood flow, and endurance.</p>
+                        <h3>Program ćwiczeń</h3>
+                        <p>Ukierunkowane ćwiczenia na kontrolę, przepływ krwi i wytrzymałość.</p>
                     </a>
                     <a href="foods-to-avoid.php" class="module-card">
                         <div class="module-icon">⚠️</div>
-                        <h3>Foods to Avoid</h3>
-                        <p>Identify and remove foods that undermine your performance.</p>
+                        <h3>Żywność, której należy unikać</h3>
+                        <p>Zidentyfikuj i usuń żywność, która podważa Twoją wydajność.</p>
                     </a>
                     <a href="advanced-techniques.php" class="module-card">
                         <div class="module-icon">🧠</div>
-                        <h3>Advanced Techniques</h3>
-                        <p>Methods to intensify pleasure and control with precision.</p>
+                        <h3>Zaawansowane techniki</h3>
+                        <p>Metody intensyfikacji przyjemności i kontroli z precyzją.</p>
                     </a>
                     <a href="mental-preparation.php" class="module-card">
                         <div class="module-icon">❤️</div>
-                        <h3>Mental Preparation</h3>
-                        <p>Fast pre‑session routine to reset your mind and body.</p>
+                        <h3>Przygotowanie mentalne</h3>
+                        <p>Szybka rutyna przed sesją, aby zresetować umysł i ciało.</p>
                     </a>
                 </div>
             </div>
@@ -166,8 +166,8 @@
                 <div class="modules-grid" style="display: grid; grid-template-columns: 1fr; max-width: 500px; margin: 0 auto;">
                     <a href="#" onclick="openLabelPopup(event)" class="module-card" style="cursor: pointer; text-align: center;">
                         <div class="module-icon">📋</div>
-                        <h3>Label Information</h3>
-                        <p>View complete product details, ingredients, and manufacturing information.</p>
+                        <h3>Informacje o etykiecie</h3>
+                        <p>Wyświetl pełne szczegóły produktu, składniki i informacje produkcyjne.</p>
                     </a>
                 </div>
             </div>
@@ -181,19 +181,19 @@
                             <div class="logo-endurox">MEN'S</div>
                             <div class="logo-prime">FORCE</div>
                         </div>
-                        <p>Your private portal for Men's Force bonuses.</p>
-                        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Contact: clientassistdesk@gmail.com</p>
+                        <p>Twój prywatny portal bonusów Men's Force.</p>
+                        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Kontakt: clientassistdesk@gmail.com</p>
                     </div>
                     <div class="footer-section">
-                        <h3>Account</h3>
+                        <h3>Konto</h3>
                         <ul>
-                            <li><a class="nav-link" href="logout.php">Logout</a></li>
-                            <li><a class="nav-link" href="#" onclick="openTermsPopup(event)" style="cursor: pointer;">Terms and Information</a></li>
+                            <li><a class="nav-link" href="logout.php">Wyloguj</a></li>
+                            <li><a class="nav-link" href="#" onclick="openTermsPopup(event)" style="cursor: pointer;">Warunki i informacje</a></li>
                         </ul>
                     </div>
                 </div>
                 <div class="copyright">
-                    <p>© <?php echo date('Y'); ?> Men's Force. All rights reserved. This website is for informational purposes only.</p>
+                    <p>© <?php echo date('Y'); ?> Men's Force. Wszelkie prawa zastrzeżone. Ta strona internetowa służy wyłącznie celom informacyjnym.</p>
                 </div>
             </div>
         </footer>

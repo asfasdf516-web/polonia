@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,14 +19,14 @@
                 </a>
                 
                 <nav class="nav desktop-nav">
-                    <a href="index.php" class="nav-link">Home</a>
-                    <a href="aphrodisiac-african-juice.php" class="nav-link">Aphrodisiac African Juice</a>
-                    <a href="additional-recipes.php" class="nav-link">Additional Recipes</a>
-                    <a href="daily-tips.php" class="nav-link">Daily Tips</a>
-                    <a href="exercises.php" class="nav-link">Exercises</a>
-                    <a href="foods-to-avoid.php" class="nav-link">Foods to Avoid</a>
-                    <a href="advanced-techniques.php" class="nav-link">Advanced Techniques</a>
-                    <a href="mental-preparation.php" class="nav-link">Mental Preparation</a>
+                    <a href="index.php" class="nav-link">Strona główna</a>
+                    <a href="aphrodisiac-african-juice.php" class="nav-link">Afrykański sok afrodyzjakowy</a>
+                    <a href="additional-recipes.php" class="nav-link">Dodatkowe przepisy</a>
+                    <a href="daily-tips.php" class="nav-link">Codzienne wskazówki</a>
+                    <a href="exercises.php" class="nav-link">Ćwiczenia</a>
+                    <a href="foods-to-avoid.php" class="nav-link">Żywność do unikania</a>
+                    <a href="advanced-techniques.php" class="nav-link">Zaawansowane techniki</a>
+                    <a href="mental-preparation.php" class="nav-link">Przygotowanie mentalne</a>
                 </nav>
                 
                 <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
@@ -37,14 +37,14 @@
             </div>
             
             <nav class="mobile-nav" id="mobileNav">
-                <a href="index.php" class="nav-link">Home</a>
-                <a href="aphrodisiac-african-juice.php" class="nav-link">Aphrodisiac African Juice</a>
-                <a href="additional-recipes.php" class="nav-link">Additional Recipes</a>
-                <a href="daily-tips.php" class="nav-link">Daily Tips</a>
-                <a href="exercises.php" class="nav-link">Exercises</a>
-                <a href="foods-to-avoid.php" class="nav-link">Foods to Avoid</a>
-                <a href="advanced-techniques.php" class="nav-link">Advanced Techniques</a>
-                <a href="mental-preparation.php" class="nav-link">Mental Preparation</a>
+                <a href="index.php" class="nav-link">Strona główna</a>
+                <a href="aphrodisiac-african-juice.php" class="nav-link">Afrykański sok afrodyzjakowy</a>
+                <a href="additional-recipes.php" class="nav-link">Dodatkowe przepisy</a>
+                <a href="daily-tips.php" class="nav-link">Codzienne wskazówki</a>
+                <a href="exercises.php" class="nav-link">Ćwiczenia</a>
+                <a href="foods-to-avoid.php" class="nav-link">Żywność do unikania</a>
+                <a href="advanced-techniques.php" class="nav-link">Zaawansowane techniki</a>
+                <a href="mental-preparation.php" class="nav-link">Przygotowanie mentalne</a>
             </nav>
         </div>
     </header>
@@ -80,7 +80,7 @@
                     
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
                         <div>
-                            <h4 style="color: #16a34a; margin-bottom: 1rem;">Ingredients</h4>
+                            <h4 style="color: #16a34a; margin-bottom: 1rem;">Składniki</h4>
                             <ul class="ingredient-list">
                                 <li>1 cup spinach (rich in magnesium)</li>
                                 <li>1 banana (potassium for muscle function)</li>
@@ -91,7 +91,7 @@
                                 <li>1 cup coconut water</li>
                             </ul>
 
-                            <h4 style="color: #16a34a; margin: 1.5rem 0 1rem 0;">Benefits</h4>
+                            <h4 style="color: #16a34a; margin: 1.5rem 0 1rem 0;">Korzyści</h4>
                             <ul style="list-style: none; margin: 0; padding: 0;">
                                 <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
                                     <span style="color: #dc2626;">❤️</span>
@@ -109,7 +109,7 @@
                         </div>
 
                         <div>
-                            <h4 style="color: #16a34a; margin-bottom: 1rem;">Instructions</h4>
+                            <h4 style="color: #16a34a; margin-bottom: 1rem;">Instrukcje</h4>
                             <ol class="step-list">
                                 <li>Add all ingredients to a high-speed blender</li>
                                 <li>Blend for 60-90 seconds until smooth</li>
@@ -143,7 +143,7 @@
                     
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
                         <div>
-                            <h4 style="color: #eab308; margin-bottom: 1rem;">Ingredients</h4>
+                            <h4 style="color: #eab308; margin-bottom: 1rem;">Składniki</h4>
                             <ul class="ingredient-list">
                                 <li>1 cup beetroot juice (natural nitrates)</li>
                                 <li>1 cup watermelon juice (citrulline)</li>
@@ -153,7 +153,7 @@
                                 <li>Pinch of sea salt</li>
                             </ul>
 
-                            <h4 style="color: #eab308; margin: 1.5rem 0 1rem 0;">Benefits</h4>
+                            <h4 style="color: #eab308; margin: 1.5rem 0 1rem 0;">Korzyści</h4>
                             <ul style="list-style: none; margin: 0; padding: 0;">
                                 <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
                                     <span style="color: #dc2626;">❤️</span>
@@ -171,7 +171,7 @@
                         </div>
 
                         <div>
-                            <h4 style="color: #eab308; margin-bottom: 1rem;">Instructions</h4>
+                            <h4 style="color: #eab308; margin-bottom: 1rem;">Instrukcje</h4>
                             <ol class="step-list">
                                 <li>Mix beetroot and watermelon juices in a large glass</li>
                                 <li>Add fresh ginger juice and honey</li>
@@ -205,7 +205,7 @@
                     
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
                         <div>
-                            <h4 style="color: #7c3aed; margin-bottom: 1rem;">Ingredients</h4>
+                            <h4 style="color: #7c3aed; margin-bottom: 1rem;">Składniki</h4>
                             <ul class="ingredient-list">
                                 <li>1 cup warm almond milk</li>
                                 <li>1 tsp ashwagandha powder (adaptogen)</li>
@@ -216,7 +216,7 @@
                                 <li>Pinch of black pepper</li>
                             </ul>
 
-                            <h4 style="color: #7c3aed; margin: 1.5rem 0 1rem 0;">Benefits</h4>
+                            <h4 style="color: #7c3aed; margin: 1.5rem 0 1rem 0;">Korzyści</h4>
                             <ul style="list-style: none; margin: 0; padding: 0;">
                                 <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
                                     <span style="color: #dc2626;">❤️</span>
@@ -234,7 +234,7 @@
                         </div>
 
                         <div>
-                            <h4 style="color: #7c3aed; margin-bottom: 1rem;">Instructions</h4>
+                            <h4 style="color: #7c3aed; margin-bottom: 1rem;">Instrukcje</h4>
                             <ol class="step-list">
                                 <li>Gently warm almond milk to 140°F (do not boil)</li>
                                 <li>Mix ashwagandha, turmeric, and cinnamon in a cup</li>
@@ -270,7 +270,7 @@
                     
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
                         <div>
-                            <h4 style="color: #059669; margin-bottom: 1rem;">Ingredients</h4>
+                            <h4 style="color: #059669; margin-bottom: 1rem;">Składniki</h4>
                             <ul class="ingredient-list">
                                 <li>1 tsp dried ginseng root</li>
                                 <li>1 tsp horny goat weed</li>
@@ -280,7 +280,7 @@
                                 <li>1 tbsp raw honey (optional)</li>
                             </ul>
 
-                            <h4 style="color: #059669; margin: 1.5rem 0 1rem 0;">Benefits</h4>
+                            <h4 style="color: #059669; margin: 1.5rem 0 1rem 0;">Korzyści</h4>
                             <ul style="list-style: none; margin: 0; padding: 0;">
                                 <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
                                     <span style="color: #dc2626;">❤️</span>
@@ -298,7 +298,7 @@
                         </div>
 
                         <div>
-                            <h4 style="color: #059669; margin-bottom: 1rem;">Instructions</h4>
+                            <h4 style="color: #059669; margin-bottom: 1rem;">Instrukcje</h4>
                             <ol class="step-list">
                                 <li>Combine all dry herbs in a tea infuser or teapot</li>
                                 <li>Heat water to 185°F (just before boiling)</li>
@@ -333,7 +333,7 @@
                     
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
                         <div>
-                            <h4 style="color: #dc2626; margin-bottom: 1rem;">Ingredients</h4>
+                            <h4 style="color: #dc2626; margin-bottom: 1rem;">Składniki</h4>
                             <ul class="ingredient-list">
                                 <li>1 oz fresh ginger juice</li>
                                 <li>1 oz pomegranate juice</li>
@@ -343,7 +343,7 @@
                                 <li>1 tbsp lemon juice</li>
                             </ul>
 
-                            <h4 style="color: #dc2626; margin: 1.5rem 0 1rem 0;">Benefits</h4>
+                            <h4 style="color: #dc2626; margin: 1.5rem 0 1rem 0;">Korzyści</h4>
                             <ul style="list-style: none; margin: 0; padding: 0;">
                                 <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
                                     <span style="color: #dc2626;">❤️</span>
@@ -361,7 +361,7 @@
                         </div>
 
                         <div>
-                            <h4 style="color: #dc2626; margin-bottom: 1rem;">Instructions</h4>
+                            <h4 style="color: #dc2626; margin-bottom: 1rem;">Instrukcje</h4>
                             <ol class="step-list">
                                 <li>Juice fresh ginger using a juicer or grate and squeeze</li>
                                 <li>Mix all ingredients in a shot glass</li>
@@ -395,7 +395,7 @@
                     
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
                         <div>
-                            <h4 style="color: #92400e; margin-bottom: 1rem;">Ingredients</h4>
+                            <h4 style="color: #92400e; margin-bottom: 1rem;">Składniki</h4>
                             <ul class="ingredient-list">
                                 <li>1 cup high-quality coffee (freshly brewed)</li>
                                 <li>1 tbsp grass-fed butter or ghee</li>
@@ -405,7 +405,7 @@
                                 <li>1/4 tsp vanilla extract (optional)</li>
                             </ul>
 
-                            <h4 style="color: #92400e; margin: 1.5rem 0 1rem 0;">Benefits</h4>
+                            <h4 style="color: #92400e; margin: 1.5rem 0 1rem 0;">Korzyści</h4>
                             <ul style="list-style: none; margin: 0; padding: 0;">
                                 <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
                                     <span style="color: #dc2626;">❤️</span>
@@ -423,7 +423,7 @@
                         </div>
 
                         <div>
-                            <h4 style="color: #92400e; margin-bottom: 1rem;">Instructions</h4>
+                            <h4 style="color: #92400e; margin-bottom: 1rem;">Instrukcje</h4>
                             <ol class="step-list">
                                 <li>Brew your coffee using your preferred method</li>
                                 <li>Add butter/ghee and MCT oil to hot coffee</li>
@@ -452,7 +452,7 @@
                         <span class="logo-prime">FORCE</span>
                     </div>
                     <div class="copyright">
-                        <p>© <?php echo date('Y'); ?> Men's Force. All rights reserved.</p>
+                        <p>© <?php echo date('Y'); ?> Men's Force. Wszelkie prawa zastrzeżone.</p>
                     </div>
                 </div>
             </div>

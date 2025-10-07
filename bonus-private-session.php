@@ -1,6 +1,6 @@
 <?php require __DIR__ . '/auth.php'; ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -32,16 +32,16 @@
           </span>
         </a>
         <nav class="nav desktop-nav">
-          <a href="index.php" class="nav-link">Home</a>
-          <a href="logout.php" class="nav-link">Logout</a>
+          <a href="index.php" class="nav-link">Strona główna</a>
+          <a href="logout.php" class="nav-link">Wyloguj</a>
         </nav>
         <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
           <span></span><span></span><span></span>
         </button>
       </div>
       <nav class="mobile-nav" id="mobileNav">
-        <a href="index.php" class="nav-link">Home</a>
-        <a href="logout.php" class="nav-link">Logout</a>
+        <a href="index.php" class="nav-link">Strona główna</a>
+        <a href="logout.php" class="nav-link">Wyloguj</a>
       </nav>
     </div>
   </header>
